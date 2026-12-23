@@ -11,5 +11,17 @@ export default defineConfig({
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
     }
+  },
+  server: {
+    proxy: {
+      '/shiki-api': {
+        target: 'https://shikimori.one', // или https://shikimori.io, если .one недоступен
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/shiki-api/, '/api'),
+        headers: {
+          'User-Agent': 'DiaChankaSite/1.0' // Обязательный заголовок для Shikimori
+        }
+      }
+    }
   }
 })

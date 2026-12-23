@@ -44,7 +44,6 @@ export default {
   width: 100%;
   height: 100%;
 
-  --button-background-base-color: #5f94d6;
   --button-text-color: #ffffff;
 
   h1{
@@ -68,10 +67,10 @@ export default {
       height: 80%;
 
       li {
-        border: 2px solid var(--button-background-base-color);
+        border: 2px solid var(--base-text-color);
         padding: 5px 10px;
         margin: 5px 10px;
-        background-color: var(--button-background-base-color);
+        background-color: var(--base-text-color);
         border-radius: 10px;
         animation: moveInBottom 5s ease-out;
         animation-fill-mode: backwards;

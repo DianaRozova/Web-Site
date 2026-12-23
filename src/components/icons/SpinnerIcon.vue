@@ -41,9 +41,9 @@ export default {
         .spinner-icon:after{
             background:
                 radial-gradient(closest-side at 50% 12.5%,
-                #5f94d6 96%,#0000) 50% 0/20% 80% repeat-y,
+                var(--base-text-color) 96%,#0000) 50% 0/20% 80% repeat-y,
                 radial-gradient(closest-side at 12.5% 50%,
-                #5f94d6 96%,#0000) 0 50%/80% 20% repeat-x;
+                var(--base-text-color) 96%,#0000) 0 50%/80% 20% repeat-x;
         }
         .spinner-icon:before,
         .spinner-icon:after {

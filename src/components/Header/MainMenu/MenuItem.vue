@@ -16,13 +16,14 @@ export default {
 </script>
 
 <template>
-    <li class="menu-link">
-        <RouterLink :to="item.to">{{ item.text }}</RouterLink>
-    </li>
+  <RouterLink :to="item.to" class="menu-link">{{ item.text }}</RouterLink>
 </template>
 
 <style scoped lang="scss">
-.main-link {
-    background-color: var(--base-background-colour);
+.menu-link {
+    background-color: var(--base-background-color);
+    font-size: 16px;
+    color: var(--base-text-color);
+    padding: 5px 10px;
 }
 </style>

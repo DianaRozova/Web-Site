@@ -20,8 +20,8 @@
   --vt-c-text-dark-1: var(--vt-c-white);
   --vt-c-text-dark-2: rgba(235, 235, 235, 0.64);
 
-  --base-background-colour: #FFFAF4;
-  --base-text-colour: #003A69;
+  --base-background-color: #FFFAF4;
+  --base-text-color: #003A69;
   --base-font: 'Arial Black';
   --base-font-size: 15px;
   --base-h1-font-size: 24px;

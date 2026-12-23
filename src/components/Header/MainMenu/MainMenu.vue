@@ -1,9 +1,8 @@
 <template>
     <div class="main-menu">
-        <button class="menu-button" @click="toggleMenu">Меню</button>
-        <ul v-if="isMenuShow" class="main-menu-links">
+        <div class="main-menu-links">
             <MenuItem v-for="(item, index) in listOfMainLinks" :item="item" :key="index" />
-        </ul>
+        </div>
     </div>
 </template>
 
@@ -21,54 +20,32 @@ export default {
             to: "/",
             text: "Главная",
         },{
-            to: "/about",
-            text: "Обо мне",
+            to: "/anime",
+            text: "Аниме",
         }],
         isMenuShow: false,
     };
   },
   methods: {
-    toggleMenu(flag) {
-        var _this = this;
-        const closeListerner = (e) => {
-            if (_this.catchOutsideClick(e))
-            window.removeEventListener('click', closeListerner) , _this.isMenuShow = false
-        }
-        window.addEventListener('click', closeListerner)
-        this.isMenuShow = (flag !== undefined && typeof(flag) === "boolean") ? flag : !this.isMenuShow;
-    },
-    catchOutsideClick(event)  {
-        // When user clicks menu — do nothing
-        if(event.target.closest('.main-menu')) return false;
-        // When user clicks outside of the menu — close the menu
-        if( this.isMenuShow && !event.target.closest('.main-menu')) return true;
-    }
   },
 }
 </script>
 
 <style scoped lang="scss">
 .main-menu {
-    background-color: var(--base-background-colour);
+    background-color: var(--base-background-color);
+    height: 100%;
     position: absolute;
     right: 15px;
 
-    .menu-button {
-        background-color: var(--base-background-colour);
-        border: none;
-        font-size: 18px;
-        color: var(--base-text-colour);
-    }
     .main-menu-links {
+        align-items: center;
+        display: flex;
+        height: 100%;
         list-style-type: none;
+        justify-content: center;
         padding: 0;
-        overflow: hidden;
-        position: absolute;
-        height: auto;
-        right: 0;
-        top: 50px;
-        width: 100px;
-        text-align: right;
+        z-index: 1;
     }
 }
 </style>

@@ -1,11 +1,10 @@
 <script>
-import { RouterLink } from 'vue-router'
-// import MainMenu from './MainMenu/MainMenu.vue';
+import MainMenu from './MainMenu/MainMenu.vue';
 
 export default {
   name: "HeaderMain",
   components: {
-    // MainMenu
+    MainMenu
   },
   data: () => {
     return {};
@@ -15,13 +14,11 @@ export default {
 
 <template>
     <header>
-        <!-- <div alt="Vue logo" class="logo"></div> -->
-        <h1 class="header">DiaChanka</h1>
+        <h3 class="header">DiaChanka</h3>
 
-        <!-- <MainMenu/> -->
+        <MainMenu/>
 
         <div class="wrapper">
-          <!-- <RouterLink to="/">Главная</RouterLink> -->
         </div>
     </header>
 </template>
@@ -39,7 +36,7 @@ header {
   .header {
     margin: auto 10px;
     font-family: 'Arial Black';
-    color: var(--base-text-colour);
+    color: var(--base-text-color);
     font-weight: bold;
     font-size: var(--base-h1-font-size);
   }
@@ -71,10 +68,4 @@ header {
     }
   }
 }
-
-// .logo {
-//   width: $header-height;
-//   height: $header-height;
-//   background: no-repeat center/contain url('../assets/favicon.png');
-// }
 </style>
