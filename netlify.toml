@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# 1. Проксируем все запросы API в нашу функцию
+[[redirects]]
+  from = "/shiki-api/*"
+  to = "/.netlify/functions/shiki-proxy"
+  status = 200
+  force = true
+
+# 2. Правило для SPA (чтобы прямые переходы на /anime и /rulet не выдавали 404)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -73,7 +73,6 @@ export async function getAnimeList({ nickname, status = 'watching', page = 1, li
   }
 
   const { data, errors } = await ratesRes.json();
-  console.log('Ответ userRates:', data?.userRates?.[0]);
   if (errors) {
     throw new Error(errors[0].message);
   }
